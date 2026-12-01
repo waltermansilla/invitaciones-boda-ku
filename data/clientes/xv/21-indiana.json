@@ -362,28 +362,6 @@
                                     "value": "$45.000"
                                 }
                             ]
-                        },
-                        {
-                            "label": "Del 15/10 al 15/01",
-                            "helperText": "Último plazo",
-                            "suggestedValues": [
-                                {
-                                    "label": "Adultos",
-                                    "value": "$110.000"
-                                },
-                                {
-                                    "label": "Adolescentes",
-                                    "value": "$60.000"
-                                },
-                                {
-                                    "label": "Niños (4 a 11 años)",
-                                    "value": "$55.000"
-                                },
-                                {
-                                    "label": "Trasnoche (ingreso 00:00hs)",
-                                    "value": "$45.000"
-                                }
-                            ]
                         }
                     ],
                     "description": "No olvides enviarnos el comprobante.",
