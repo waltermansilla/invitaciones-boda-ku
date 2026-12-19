@@ -570,13 +570,13 @@
                 {
                     "id": "location-recepcion",
                     "data": {
-                        "title": "Iglesia y Fiesta",
-                        "address": "Salón 'Los Silos', San Benito, Entre Ríos",
+                        "title": "¿Dónde?",
+                        "address": "Iglesia Catedral, Paraná, Entre Ríos",
                         "datetime": {
-                            "time": "Horario a definir"
+                            "time": "21:00 hs"
                         },
                         "button": {
-                            "url": "https://maps.app.goo.gl/DR15DrYTVJtgwdPt5?g_st=iw"
+                            "url": "https://maps.app.goo.gl/39sbqfYhN9ssAaGt6?g_st=iw"
                         }
                     }
                 },
@@ -587,12 +587,16 @@
                             {
                                 "icon": "church",
                                 "name": "Ceremonia religiosa",
-                                "time": "Horario a definir"
+                                "time": "21:00 hs",
+                                "button": {
+                                    "text": "Cómo llegar",
+                                    "url": "https://maps.app.goo.gl/39sbqfYhN9ssAaGt6?g_st=iw",
+                                    "variant": "primary"
+                                }
                             },
                             {
                                 "icon": "party",
                                 "name": "Fiesta y celebración",
-                                "time": "Horario a definir",
                                 "button": {
                                     "text": "Cómo llegar",
                                     "url": "https://maps.app.goo.gl/DR15DrYTVJtgwdPt5?g_st=iw",
