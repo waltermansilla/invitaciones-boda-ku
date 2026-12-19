@@ -597,6 +597,7 @@
                             {
                                 "icon": "party",
                                 "name": "Fiesta y celebración",
+                                "time": "Luego de Iglesia",
                                 "button": {
                                     "text": "Cómo llegar",
                                     "url": "https://maps.app.goo.gl/DR15DrYTVJtgwdPt5?g_st=iw",
